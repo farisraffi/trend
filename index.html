@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TikTok Hand Effect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>HAND EFFECT</h1>
+        <p>Control the effects with your hands</p>
+    </header>
+
+    <main>
+        <div class="camera-box">
+            <video id="camera" autoplay playsinline></video>
+            <canvas id="effects"></canvas>
+
+            <div id="status">Menunggu kamera...</div>
+        </div>
+
+        <div class="controls">
+            <button id="startCamera">Nyalakan Kamera</button>
+
+            <button id="playMusic">Putar Musik</button>
+
+            <button id="pauseMusic">Pause Musik</button>
+        </div>
+
+        <audio id="music" src="musik.mp3" loop></audio>
+
+        <div class="instructions">
+            <h3>Gerakan Tangan</h3>
+
+            <p>👍 Jempol ke bawah = Hujan</p>
+            <p>❤️ Kedua tangan membentuk love = Love</p>
+            <p>🕸️ Telunjuk dan kelingking = Disco</p>
+        </div>
+    </main>
+
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>
